@@ -1,73 +1,119 @@
-# React + TypeScript + Vite
+# NestMatch = Room & Roommate Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+NestMatch is a modern full-stack web application that helps users find rental rooms and compatible roommates through a simple, responsive, and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The platform allows users to create accounts, post room listings, search available rooms, create roommate requirement posts, manage their profile, and save favorite rooms or roommate profiles for later. It is designed for students, working professionals, and anyone looking for accommodation.
 
-## React Compiler
+# Features :-
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## User Authentication :-
 
-## Expanding the ESLint configuration
+- Secure Sign Up & Login using Firebase Authentication
+- Protected routes for authenticated users
+- Logout functionality
+- Persistent login sessions
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Room Management:-
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Add new room listings
+- View all available rooms
+- View detailed room information
+- Edit your own room listings
+- Delete room listings
+- Display rent, location, amenities, contact details, and availability
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Roommate Finder:-
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Create roommate requirement posts
+- Browse roommate profiles
+- View roommate details
+- Edit your roommate posts
+- Delete roommate posts
+- Match Finder to discover suitable roommates
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Saved Items:-
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- Save favorite rooms
+- Save favorite roommate profiles
+- Remove saved items anytime
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📊 Dashboard:-
+
+- Personalized user dashboard
+- Dynamic user avatar
+- Quick access to profile
+- Manage rooms and roommate posts
+-
+## 👤 User Profile:-
+
+- Personalized dashboard for every user
+- Displays user information (Name & Email)
+- Dynamic avatar generated from the first letter of the user's name (or email if the name is unavailable)
+- Manage your room listings
+- Manage your roommate posts
+  
+## User Experience:-
+
+- Responsive design for desktop, tablet, and mobile
+- Clean and modern UI
+- Fast navigation with React Router
+- Loading states
+- Empty state handling
+
+
+# Tech Stack:-
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- React Router DOM
+- Tailwind CSS
+
+### Backend & Database
+
+- Firebase Authentication
+- Firebase Firestore
+
+### Deployment
+
+- Vercel
+
+### Version Control
+
+- Git
+- GitHub
+
+---
+
+# Live Demo
+
+https://nest-match-five.vercel.app
+
+---
+
+# 🚀 Future Enhancements:-
+
+- Real-time chat between roommates
+- Google Sign-In
+- Email verification
+- Advanced search filters
+- Location-based recommendations
+- AI-powered roommate matching
+- Notifications
+- Dark Mode
+- Room booking requests
+
+---
+
+# 👨‍💻 Author
+
+*Mohit Sharma*
+
+- GitHub: https://github.com/mohittsharma07
+- Email: mohittt247@gmail.com
+---
+⭐ If you found this project useful, consider giving it a star on GitHub.
